@@ -55,5 +55,25 @@ namespace PraktikumADO
             }
         }
 
+        private void btnHitungMhs_Click(object sender, EventArgs e)
+        {
+            Koneksi();
+            try
+            {
+                conn.Open();
+                cmd = new SqlCommand("SELECT COUNT(*) FROM Mahasiswa", conn);
+                int count = (int)cmd.ExecuteScalar();
+                textBox1.Text = "Jumlah Mahasiswa: " + count.ToString();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+        }
+
     }
 }
