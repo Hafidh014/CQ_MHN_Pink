@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraktikumADO", "PraktikumADO.csproj", "{7EDC23A0-B06D-4DDB-8A52-B3DA9B98D20D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7EDC23A0-B06D-4DDB-8A52-B3DA9B98D20D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EDC23A0-B06D-4DDB-8A52-B3DA9B98D20D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EDC23A0-B06D-4DDB-8A52-B3DA9B98D20D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EDC23A0-B06D-4DDB-8A52-B3DA9B98D20D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6118AD03-D510-4A2C-9056-B3B0A0E677B2}
+	EndGlobalSection
+EndGlobal
