@@ -37,5 +37,23 @@ namespace PraktikumADO
             );
         }
 
+        private void btnConnect_Click(object sender, EventArgs e)
+        {
+            Koneksi();
+            try
+            {
+                conn.Open();
+                MessageBox.Show("Koneksi Berhasil");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Koneksi Gagal: " + ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+        }
+
     }
 }
