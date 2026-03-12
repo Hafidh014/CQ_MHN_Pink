@@ -29,5 +29,13 @@ namespace PraktikumADO
         {
 
         }
+
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=DESKTOP-MNFM95A\\HAFIDH;Initial Catalog=DBAkademikAD0;Integrated Security=True"
+            );
+        }
+
     }
 }
