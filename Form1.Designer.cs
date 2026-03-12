@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.label1 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.textBoxHasil = new System.Windows.Forms.TextBox();
             this.btnConnect = new System.Windows.Forms.Button();
             this.btnHitungMhs = new System.Windows.Forms.Button();
             this.btnHitungMK = new System.Windows.Forms.Button();
@@ -46,14 +46,14 @@
             this.label1.TabIndex = 0;
             this.label1.Text = "Hasil";
             // 
-            // textBox1
+            // textBoxHasil
             // 
-            this.textBox1.Location = new System.Drawing.Point(265, 133);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.ReadOnly = true;
-            this.textBox1.Size = new System.Drawing.Size(445, 26);
-            this.textBox1.TabIndex = 1;
-            this.textBox1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
+            this.textBoxHasil.Location = new System.Drawing.Point(265, 133);
+            this.textBoxHasil.Name = "textBoxHasil";
+            this.textBoxHasil.ReadOnly = true;
+            this.textBoxHasil.Size = new System.Drawing.Size(445, 26);
+            this.textBoxHasil.TabIndex = 1;
+            this.textBoxHasil.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // btnConnect
             // 
@@ -100,7 +100,7 @@
             this.Controls.Add(this.btnHitungMK);
             this.Controls.Add(this.btnHitungMhs);
             this.Controls.Add(this.btnConnect);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.textBoxHasil);
             this.Controls.Add(this.label1);
             this.Name = "Form1";
             this.Text = "SqlCommand, ExecuteNonQuery, ExecuteScalar";
@@ -113,7 +113,7 @@
         #endregion
 
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox textBoxHasil;
         private System.Windows.Forms.Button btnConnect;
         private System.Windows.Forms.Button btnHitungMhs;
         private System.Windows.Forms.Button btnHitungMK;

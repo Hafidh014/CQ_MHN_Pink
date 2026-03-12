@@ -63,7 +63,7 @@ namespace PraktikumADO
                 conn.Open();
                 cmd = new SqlCommand("SELECT COUNT(*) FROM Mahasiswa", conn);
                 int count = (int)cmd.ExecuteScalar();
-                textBox1.Text = "Jumlah Mahasiswa: " + count.ToString();
+                textBoxHasil.Text = "Jumlah Mahasiswa: " + count.ToString();
             }
             catch (Exception ex)
             {
@@ -75,5 +75,29 @@ namespace PraktikumADO
             }
         }
 
+        private void btnHitungMK_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+
+                string query = "SELECT COUNT(*) FROM MataKuliah";
+                cmd = new SqlCommand(query, conn);
+
+                int jumlah = (int)cmd.ExecuteScalar();
+                textBoxHasil.Text = jumlah.ToString();
+
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+            finally
+            {
+                conn.Close();
+            }
+        }
     }
 }
